@@ -1,0 +1,8 @@
+Fija A ( 0): B=4 C=3
+Fija C ( 3): D=11 E=10
+Fija B ( 4): D=10
+Fija D (10): F=19
+Fija E (10): G=22
+Fija F (19): G=20
+Fija G (20):
+Distancias desde A: A=0 B=4 C=3 D=10 E=10 F=19 G=20

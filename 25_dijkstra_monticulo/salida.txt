@@ -1,0 +1,10 @@
+A:  0  A
+B:  4  A-B
+C:  3  A-C
+D: 10  A-B-D
+E: 10  A-C-E
+F: 19  A-B-D-F
+G: 20  A-B-D-F-G
+Grafo de 2000 vertices y 11999 arcos
+  Suma de distancias: 271673
+  Tamano maximo del monticulo: 1689

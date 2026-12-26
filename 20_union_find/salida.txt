@@ -1,0 +1,11 @@
+unir(0, 1): fusion, componentes = 7
+unir(2, 3): fusion, componentes = 6
+unir(1, 3): fusion, componentes = 5
+unir(4, 5): fusion, componentes = 4
+unir(6, 7): fusion, componentes = 3
+unir(5, 7): fusion, componentes = 2
+unir(0, 2): sin efecto, componentes = 2
+unir(3, 7): fusion, componentes = 1
+padre: 0 0 0 0 0 4 4 4
+buscar(7) = 0
+padre: 0 0 0 0 0 4 4 0

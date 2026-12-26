@@ -1,0 +1,7 @@
+Mezcla secuencial: 514 mil registros movidos
+  8 + 12 = 20 (acumulado 20)
+  15 + 20 = 35 (acumulado 55)
+  20 + 35 = 55 (acumulado 110)
+  35 + 50 = 85 (acumulado 195)
+  55 + 85 = 140 (acumulado 335)
+Mezcla voraz     : 335 mil registros movidos

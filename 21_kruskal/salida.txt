@@ -1,0 +1,10 @@
+F-G ( 1): aceptada
+D-E ( 2): aceptada
+A-C ( 3): aceptada
+A-B ( 4): aceptada
+B-C ( 5): rechazada, cierra un ciclo
+B-D ( 6): aceptada
+C-E ( 7): rechazada, cierra un ciclo
+C-D ( 8): rechazada, cierra un ciclo
+D-F ( 9): aceptada
+Peso del arbol minimo: 25

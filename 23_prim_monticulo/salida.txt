@@ -1,0 +1,9 @@
+Entra A como inicio
+Entra C por A-C (3)
+Entra B por A-B (4)
+Entra D por B-D (6)
+Entra E por D-E (2)
+Entra F por D-F (9)
+Entra G por F-G (1)
+Peso del arbol minimo: 25
+Entradas obsoletas: 3, sin procesar: 2
